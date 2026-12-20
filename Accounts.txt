@@ -1,0 +1,4 @@
+id   full_name          email         password    role    student_code  department
+--  ------------  ------------------  ---------  -------  ------------  ----------
+ 1  System Admin  admin@library.com   admin123   ADMIN
+ 2  yousef        yousef@library.com  yousef123  STUDENT  202520106     cs
