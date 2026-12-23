@@ -40,8 +40,11 @@ src/
     └── resources/      (database.db, database.db.sql, database.sql)
 pom.xml
 
+```
 Special thanks for: 
-Ans essam
-Mostafa Rafeek
-Mostafa Abd Elhamid 
-Mahmoud Ahmed
+
+- Ans Essam 
+- Mostafa Rafeek
+- Mostafa Abd Elhamid 
+- Mahmoud Ahmed
+- 
